@@ -2,218 +2,111 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>MRI Rating Dial | Hybridmojo</title>
+<meta name="claude:search" content="Product page for a Hybridmojo MRI and MEG compatible research input device, with photos, a system layout diagram, key features, specifications and how to request a quote. Clean white engineering spec-sheet look with orange accents.">
+<meta name="description" content="MRI rating dial for continuous pain, craving and affect ratings: one 0-1023 knob axis and two buttons, a standard USB game controller with no drivers.">
+<meta name="keywords" content="MRI rating dial, fMRI continuous rating, pain rating fMRI, VAS, MRI compatible dial, USB joystick">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hybridmojo - Rating Dial</title>
-<meta name="description" content="fMRI rating dial with two buttons: continuous (VAS) rating input over USB, no drivers">
-<meta name="keywords" content="fMRI, rating dial, visual analog scale, continuous rating, MRI compatible, response device">
-<style>
-  /* Minimal self-contained styling. Delete this block if you want the page to inherit the site stylesheet. */
-  body { font: 16px/1.55 Georgia, "Times New Roman", serif; color:#222; max-width:960px; margin:0 auto; padding:0 16px 40px; background:#fff; }
-  header { text-align:center; padding:18px 0 6px; }
-  header img { max-width:260px; height:auto; }
-  .tag { color:#666; font-style:italic; margin:4px 0 10px; }
-  nav { text-align:center; margin:8px 0 22px; }
-  nav a { margin:0 12px; color:#333; text-decoration:none; letter-spacing:.08em; font-size:14px; font-family:system-ui,sans-serif; }
-  nav a:hover { text-decoration:underline; }
-  h1 { text-align:center; font-weight:400; font-size:2rem; margin:.3em 0; }
-  h2 { font-weight:400; border-bottom:1px solid #ddd; padding-bottom:4px; margin-top:2em; }
-  .buttons { text-align:center; margin:14px 0 26px; }
-  .buttons a { display:inline-block; margin:4px 6px; padding:10px 22px; border:1px solid #333; color:#333; text-decoration:none; font-family:system-ui,sans-serif; font-size:14px; letter-spacing:.05em; border-radius:3px; }
-  .buttons a.primary { background:#333; color:#fff; }
-  .hero { display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:center; }
-  .hero figure { margin:0; flex:1 1 300px; text-align:center; }
-  .hero img { max-width:100%; height:auto; }
-  /* virtual dial */
-  .sim { flex:1 1 340px; max-width:420px; text-align:center; font-family:system-ui,sans-serif; }
-  .sim svg { width:100%; height:auto; touch-action:none; user-select:none; -webkit-user-select:none; }
-  .sim .readout { display:flex; justify-content:center; gap:22px; font-variant-numeric:tabular-nums; font-size:14px; color:#444; margin-top:4px; }
-  .sim .readout b { font-size:20px; color:#111; display:block; }
-  .sim .cap { font-size:12px; color:#777; margin-top:6px; }
-  .bar { height:10px; background:#e6e6e6; border-radius:5px; margin:10px 18px 0; overflow:hidden; }
-  .bar i { display:block; height:100%; width:0; background:#3b82c4; }
-  ul.feat li { margin:3px 0; }
-  .note { font-size:14px; color:#666; }
-  footer { text-align:center; margin-top:40px; color:#666; font-size:14px; }
-  footer img { max-width:140px; height:auto; display:block; margin:8px auto 0; }
-</style>
+<meta property="og:title" content="MRI Rating Dial | Hybridmojo">
+<meta property="og:description" content="MRI rating dial for continuous pain, craving and affect ratings: one 0-1023 knob axis and two buttons, a standard USB game controller with no drivers.">
+<link rel="icon" type="image/gif" href="../../favicon.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@400&display=swap">
+<link rel="stylesheet" href="../../products/mri/mri-v2.css">
 </head>
 <body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../index.html"><img src="../../images/atomic-logo-with-name2.png" alt="Hybridmojo" width="400" height="74"><span>MRI/MEG-Safe Devices for Neuroscience Research</span></a>
+  <nav class="nav" aria-label="Main"><a href="../../index.html#products">PRODUCTS</a><a href="../../index.html#services">SERVICES</a><a href="../../index.html#contact">CONTACT</a></nav>
+</div></header>
+<div class="wrap crumbs"><span><a href="../../index.html">Home</a> / <a href="../../index.html#products">MRI products</a> / Rating dial</span><span class="alt">See also: <a href="joystick.html">Joystick for MRI &rarr;</a></span></div>
 
-<header>
-  <a href="../../index.html"><img src="../../images/atomic-logo-with-name2.png" alt="Hybridmojo"></a>
-  <div class="tag">Custom Product Development</div>
-</header>
-
-<nav>
-  <a href="../../index.html#page-nav-organize">PORTFOLIO</a>
-  <a href="../../index.html#page-nav-display">SERVICES</a>
-  <a href="../../index.html#page-nav-share">share</a>
-  <a href="../../index.html#page-nav-contact">Contact Us</a>
-</nav>
-
-<h1>Rating Dial with Two Buttons for MRI</h1>
-
-<div class="buttons">
-  <a class="primary" href="dial.html#page-nav-display">Purchase</a>
-  <a href="dial.html#page-nav-contact">Request a Custom Quote</a>
-</div>
-
-<div class="hero">
-  <figure>
-    <!-- TODO: replace with a photo of the finished device -->
-    <img src="images/dial-1-1500.jpg" alt="Rating dial with two buttons">
-  </figure>
-
-  <div class="sim" id="sim">
-    <svg id="dialSvg" viewBox="0 0 400 330" role="img" aria-label="Virtual dial: drag the knob to turn it, click the two buttons">
-      <!-- base -->
-      <rect x="20" y="20" width="360" height="290" rx="26" fill="#e9e9e4" stroke="#b9b9b0" stroke-width="2"/>
-      <!-- scale -->
-      <g id="ticks"></g>
-      <text x="92" y="268" font-size="13" fill="#666" text-anchor="middle">0</text>
-      <text x="308" y="268" font-size="13" fill="#666" text-anchor="middle">1023</text>
-      <!-- knob -->
-      <g id="knob" style="cursor:grab">
-        <circle cx="200" cy="160" r="86" fill="#f7f7f4" stroke="#9a9a92" stroke-width="3"/>
-        <circle cx="200" cy="160" r="70" fill="none" stroke="#d6d6cf" stroke-width="2"/>
-        <!-- two-finger grip pockets -->
-        <circle cx="200" cy="108" r="17" fill="#e4e4de" stroke="#b5b5ac" stroke-width="2"/>
-        <circle cx="200" cy="212" r="17" fill="#e4e4de" stroke="#b5b5ac" stroke-width="2"/>
-        <line x1="200" y1="76" x2="200" y2="102" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>
-      </g>
-      <circle cx="200" cy="160" r="9" fill="#b9b9b0"/>
-      <!-- buttons -->
-      <g id="b1" style="cursor:pointer" tabindex="0" role="button" aria-label="Button 1">
-        <rect x="36" y="130" width="46" height="60" rx="12" fill="#d4d4cc" stroke="#8d8d85" stroke-width="2"/>
-        <text x="59" y="166" font-size="16" fill="#333" text-anchor="middle">1</text>
-      </g>
-      <g id="b2" style="cursor:pointer" tabindex="0" role="button" aria-label="Button 2">
-        <rect x="318" y="130" width="46" height="60" rx="12" fill="#d4d4cc" stroke="#8d8d85" stroke-width="2"/>
-        <text x="341" y="166" font-size="16" fill="#333" text-anchor="middle">2</text>
-      </g>
-    </svg>
-    <div class="bar"><i id="barFill"></i></div>
-    <div class="readout">
-      <div><b id="vVal">512</b>axis (0&ndash;1023)</div>
-      <div><b id="vB1">up</b>button 1</div>
-      <div><b id="vB2">up</b>button 2</div>
-    </div>
-    <div class="cap">Virtual dial: drag the knob (or use arrow keys / mouse wheel) and click the buttons.<br>
-      <a href="rating_demo.html">Try the continuous rating task demo</a></div>
+<main id="vd-dial" class="vd">
+<section class="wrap hero">
+  <div>
+    <span class="tag">New &middot; MRI</span>
+    <h1>Rating dial for MRI</h1>
+    <p class="lede">A single knob with two buttons for continuous ratings in the scanner: pain, craving, affect, arousal, intensity, or any visual analog scale. Your PC sees a standard USB game controller, so it works without drivers.</p>
+    <div class="cta"><a class="btn" href="#page-nav-contact">Request a quote</a><a class="btn ghost" href="#try-it">Try the continuous rating demo</a></div>
   </div>
-</div>
+  <figure class="vd-panel vd-device dl-dev">
+    <div class="vd-head"><b>Virtual rating dial</b><span>drag the knob, scroll, or use the arrow keys</span></div>
+    <svg class="dl-svg" viewBox="0 0 300 250" tabindex="0" role="slider" aria-label="Virtual rating dial">
+      <rect x="10" y="20" width="280" height="222" rx="26" fill="#2b3238"/>
+      <circle cx="150" cy="130" r="92" fill="none" stroke="#3d464d" stroke-width="10"/>
+      <path id="dl-arc" d="" fill="none" stroke="#add39c" stroke-width="10" stroke-linecap="round"/>
+      <text x="62" y="232" fill="#c9d1d6" font-size="12" text-anchor="middle">0</text><text x="238" y="232" fill="#c9d1d6" font-size="12" text-anchor="middle">1023</text>
+      <g id="dl-knob" style="cursor:grab"><circle cx="150" cy="130" r="62" fill="#eef0f1" stroke="#9aa3aa" stroke-width="2"/><circle cx="150" cy="130" r="50" fill="#e2e6e8"/><rect x="146" y="74" width="8" height="30" rx="4" fill="#e5683f"/></g>
+      <g class="dl-b" data-b="0" tabindex="0" role="button" aria-label="Button 1"><circle cx="38" cy="58" r="16" fill="#e5683f"/><text x="38" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text></g>
+      <g class="dl-b" data-b="1" tabindex="0" role="button" aria-label="Button 2"><circle cx="262" cy="58" r="16" fill="#4f7a3c"/><text x="262" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text></g>
+    </svg>
+    <p class="note" style="margin:8px 0 0">Product photos coming soon. This is a simulation of the dial.</p>
+  </figure>
+</section>
 
-<h2>Overview</h2>
-<p>The Rating Dial is a single-axis input device for continuous ratings during fMRI: pain, craving, affect, arousal, intensity, or any visual analog scale (VAS) task. The participant turns a knob with two fingers, like a volume control, and the rotation appears to your stimulus software as a smooth 0&ndash;1023 axis value. Two buttons, one on each side of the dial, can be used for confirmations, onset markers or event responses.</p>
-<p>It is built on a heavy base so it can be rested on a thigh or tray without being held down, and the knob is operated with small finger movements that keep the forearm and head still. It presents itself to the computer as a standard USB game controller (a mouse mode is also available), so it works without drivers.</p>
+<section class="band pale" id="try-it"><div class="wrap">
+  <h2>Try it: continuous rating</h2>
+  <p>Turn the virtual dial above and press its buttons. The PC receives a smooth 0&ndash;1023 axis value plus two buttons, and your task software turns that into a rating scale and a time course, like the stand-in below.</p>
+  <div class="dl-grid">
+    <div class="vd-panel">
+      <div class="vd-head"><b>USB game controller</b><span>what the PC receives</span></div>
+      <div class="jy-axis"><span>X axis</span><div class="dl-bar"><i></i></div><b class="dl-v mono">512</b></div>
+      <span class="tp-lbl">Buttons</span>
+      <div class="jy-lights"><span class="dl-light jy-light" style="--c:#e5683f">1</span><span class="dl-light jy-light" style="--c:#4f7a3c">2</span></div>
+    </div>
+    <div class="vd-panel">
+      <div class="vd-head"><b>Your experiment</b><span>rating scale and the last 20 seconds</span></div>
+      <div class="dl-vas"><i></i></div>
+      <div class="dl-vasl"><span>No pain</span><span>Worst pain imaginable</span></div>
+      <div class="dl-tracebox"><canvas class="dl-trace"></canvas></div>
+      <p class="note" style="margin:6px 0 0">Button presses appear as markers on the trace: <b style="color:#e5683f">button 1</b>, <b style="color:#4f7a3c">button 2</b>.</p>
+    </div>
+  </div>
+</div></section>
+<script src="virtual-dial.js"></script>
 
-<h2>Features</h2>
-<ul class="feat">
-  <li>One rotary axis, 0&ndash;1023 over the full travel, with hard end stops</li>
-  <li>Two buttons, debounced in firmware</li>
-  <li>Appears as a USB joystick (X axis plus buttons 1 and 2); no drivers needed</li>
-  <li>Firmware filtering to suppress electrical noise and keep the signal steady at rest</li>
-  <li>Free browser-based configurator (Chrome or Edge) for calibration, filtering and inversion; no software to install</li>
-  <li>Free demo continuous rating task you can run in a browser to check your setup</li>
-  <li>Non-ferrous construction in the parts near the participant; heavy plastic base</li>
-  <li>Two-finger knob; knob diameter and grip are adjustable on request</li>
-  <li>Works with software that reads a joystick or game controller, such as E-Prime</li>
-  <li>For research use only</li>
-</ul>
-<p class="note">Please have your MR safety officer review the device and test it in your own environment before use with participants. We can supply material information on request.</p>
-
-<h2>Gallery</h2>
-<p>
-  <!-- TODO: add photos and the screencast -->
-  <!-- <video controls preload="metadata" width="640" poster="images/dial-video-poster.jpg"><source src="images/dial-demo.mp4" type="video/mp4"></video> -->
-</p>
-
-<h2 id="page-nav-display">Purchase</h2>
-<p>Please request a quote below. Typical lead time is a few weeks. Evaluation arrangements are available for new users; ask when you contact us.</p>
-
-<h2 id="page-nav-contact">Request a quote.</h2>
-<p>Email <a href="mailto:peter@hybridmojo.com?subject=Rating%20Dial%20quote">peter@hybridmojo.com</a> with the product of interest and your shipping address.</p>
-
-<footer>
-  (C) Hybridmojo, LLC
-  <img src="../../images/atomic-logo-with-name2.png" alt="Hybridmojo">
-</footer>
-
-<script>
-(function () {
-  var MIN = -135, MAX = 135;                 // knob travel in degrees (270 total)
-  var ang = 0;                               // current angle
-  var CX = 200, CY = 160;
-  var svg = document.getElementById('dialSvg');
-  var knob = document.getElementById('knob');
-  var ticks = document.getElementById('ticks');
-  var NS = 'http://www.w3.org/2000/svg';
-
-  // scale ticks around the knob
-  for (var i = 0; i <= 10; i++) {
-    var a = (MIN + (MAX - MIN) * i / 10) * Math.PI / 180;
-    var r1 = 100, r2 = (i % 5 === 0) ? 118 : 110;
-    var l = document.createElementNS(NS, 'line');
-    l.setAttribute('x1', CX + r1 * Math.sin(a)); l.setAttribute('y1', CY - r1 * Math.cos(a));
-    l.setAttribute('x2', CX + r2 * Math.sin(a)); l.setAttribute('y2', CY - r2 * Math.cos(a));
-    l.setAttribute('stroke', '#888'); l.setAttribute('stroke-width', i % 5 === 0 ? 3 : 1.5);
-    ticks.appendChild(l);
-  }
-
-  function value() { return Math.round((ang - MIN) / (MAX - MIN) * 1023); }
-  function render() {
-    knob.setAttribute('transform', 'rotate(' + ang + ' ' + CX + ' ' + CY + ')');
-    var v = value();
-    document.getElementById('vVal').textContent = v;
-    document.getElementById('barFill').style.width = (v / 1023 * 100) + '%';
-  }
-  function setAng(a) { ang = Math.max(MIN, Math.min(MAX, a)); render(); }
-
-  // drag: track the pointer angle around the knob centre and apply the change,
-  // so the knob follows the finger and stops at the end stops.
-  function ptAngle(e) {
-    var p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY;
-    var q = p.matrixTransform(svg.getScreenCTM().inverse());
-    return Math.atan2(q.x - CX, -(q.y - CY)) * 180 / Math.PI;
-  }
-  var dragging = false, last = 0;
-  knob.addEventListener('pointerdown', function (e) {
-    dragging = true; last = ptAngle(e); knob.setPointerCapture(e.pointerId);
-    knob.style.cursor = 'grabbing'; e.preventDefault();
-  });
-  knob.addEventListener('pointermove', function (e) {
-    if (!dragging) return;
-    var a = ptAngle(e), d = a - last;
-    if (d > 180) d -= 360; if (d < -180) d += 360;   // wrap
-    last = a;
-    // keep the pointer and knob in step: if the knob is pinned at a stop, don't accumulate
-    setAng(ang + d);
-  });
-  function end(e) { dragging = false; knob.style.cursor = 'grab'; }
-  knob.addEventListener('pointerup', end);
-  knob.addEventListener('pointercancel', end);
-
-  svg.addEventListener('wheel', function (e) { e.preventDefault(); setAng(ang + (e.deltaY < 0 ? 6 : -6)); }, { passive: false });
-  svg.setAttribute('tabindex', '0');
-  svg.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { setAng(ang + 5); e.preventDefault(); }
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { setAng(ang - 5); e.preventDefault(); }
-  });
-
-  // buttons
-  function wireButton(id, label) {
-    var g = document.getElementById(id), r = g.querySelector('rect'), out = document.getElementById(label);
-    function set(down) { r.setAttribute('fill', down ? '#f0b24a' : '#d4d4cc'); out.textContent = down ? 'DOWN' : 'up'; }
-    g.addEventListener('pointerdown', function (e) { g.setPointerCapture(e.pointerId); set(true); e.preventDefault(); });
-    g.addEventListener('pointerup', function () { set(false); });
-    g.addEventListener('pointercancel', function () { set(false); });
-    g.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Enter') { set(true); e.preventDefault(); } });
-    g.addEventListener('keyup', function (e) { if (e.key === ' ' || e.key === 'Enter') set(false); });
-  }
-  wireButton('b1', 'vB1'); wireButton('b2', 'vB2');
-
-  setAng(0);
-})();
-</script>
+<section class="band"><div class="wrap split">
+  <div>
+    <h2>Overview</h2>
+    <p>The participant turns the knob with two fingers, like a volume control, and the rotation reaches your stimulus software as a smooth 0&ndash;1023 axis. The two buttons, one on each side of the dial, work for confirmations, onset markers or event responses.</p>
+    <p>A heavy base lets it rest on a thigh or tray without being held down, and the small finger movements keep the forearm and head still.</p>
+    <ul class="ticks">
+      <li>One rotary axis, 0&ndash;1023 over the full travel, with hard end stops</li>
+      <li>Two buttons, debounced in firmware</li>
+      <li>Appears as a USB joystick (X axis plus buttons 1 and 2); a mouse mode is also available</li>
+      <li>Firmware filtering keeps the signal steady at rest</li>
+      <li>Free browser-based configurator (Chrome or Edge) for calibration, filtering and inversion</li>
+      <li>Works with software that reads a joystick or game controller, such as E-Prime</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Specifications</h2>
+    <table class="spec"><tbody>
+      <tr><th>Axis</th><td>1 rotary axis, 0&ndash;1023, hard end stops</td></tr>
+      <tr><th>Buttons</th><td>2, one on each side of the knob</td></tr>
+      <tr><th>Host interface</th><td>USB joystick (HID), no drivers; mouse mode available</td></tr>
+      <tr><th>Construction</th><td>Non-ferrous parts near the participant; heavy plastic base</td></tr>
+      <tr><th>Knob</th><td>Two-finger grip; diameter and grip adjustable on request</td></tr>
+      <tr><th>Use</th><td>For research use only</td></tr>
+    </tbody></table>
+    <p class="note" style="margin-top:14px">Please have your MR safety officer review the device and test it in your own environment before use with participants. We can supply material information on request. Typical lead time is a few weeks, and evaluation arrangements are available for new users.</p>
+  </div>
+</div></section>
+<section class="band pale quoteband" id="page-nav-contact"><div class="wrap quote">
+  <div><h2>Request a quote</h2>
+  <p>Email us with:</p>
+  <ol><li>The product and quantity</li><li>Your full shipping address, including a phone number for the carrier</li><li>Your scanner make and field strength, plus any special requirements (for the MIDI keyboard, whether you want the optional hardware EMI filter)</li></ol>
+  <p class="note">Most orders are grant-funded; we can provide a formal quote for your purchasing department before a PO is issued.</p></div>
+  <div class="mail"><img src="../../email.png" alt="Email address for quotes" width="684" height="85"></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>&copy; <span id="year">2026</span> Hybridmojo, LLC &middot; For research use only</span><img src="../../images/atomic-logo-with-name2.png" alt="Hybridmojo" width="400" height="74"></div></footer>
+<dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">&times;</button><img alt=""><p></p></dialog>
+<script>{
+document.getElementById('year').textContent=new Date().getFullYear();
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+document.querySelectorAll('.gal button,.shot button').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;li.alt=b.dataset.cap;lp.textContent=b.dataset.cap;lb.showModal();}));
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('x'))lb.close();});
+}</script>
 </body>
 </html>

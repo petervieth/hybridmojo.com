@@ -209,3 +209,53 @@ kbd{font-family:Menlo,Consolas,monospace;font-size:13px;border:1px solid var(--l
 .sizes small,.cmp small{color:var(--soft)}
 .cmp tbody th{width:18%}.cmp thead th{width:auto}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* virtual joystick + dial */
+.jy-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.8fr) minmax(0,1.15fr);gap:14px;align-items:start}
+@media(max-width:1000px){.jy-grid{grid-template-columns:1fr 1fr}.jy-task{grid-column:1/-1}}
+@media(max-width:640px){.jy-grid{grid-template-columns:1fr}}
+.jy-svg,.dl-svg{width:100%;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none}
+.jy-stickarea{cursor:grab}.vd.grab .jy-stickarea,.vd.grab #dl-knob{cursor:grabbing}
+.jy-b,.dl-b{cursor:pointer}.jy-b:focus,.dl-b:focus{outline:none}.jy-b:focus-visible circle,.dl-b:focus-visible circle{stroke:#1f2a33;stroke-width:3}
+.jy-b.down circle,.dl-b.down circle{filter:brightness(.78)}
+.jy-axis{display:grid;grid-template-columns:52px 1fr 44px;gap:10px;align-items:center;font-size:14px;margin:8px 0}
+.jy-axis b{text-align:right;font-size:14px}
+.dl-bar{position:relative;height:12px;border-radius:6px;background:#e6eaed}
+.dl-bar i{position:absolute;top:-3px;width:4px;height:18px;margin-left:-2px;background:var(--accent);border-radius:2px;left:50%}
+.jy-lights{display:flex;gap:8px;flex-wrap:wrap}
+.jy-light{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;border:2px solid var(--c);color:var(--c);background:#fff}
+.jy-light.on{background:var(--c);color:#fff}
+.jy-screen{position:relative;aspect-ratio:16/10;background:#1f2a33;border-radius:8px;overflow:hidden}
+.jy-fix{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#5d6a74;font-size:22px}
+.jy-tgt,.jy-ans,.jy-cur{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%}
+.jy-tgt{background:#f2c25c;box-shadow:0 0 0 4px rgba(242,194,92,.3)}
+.jy-cur{background:#fff;width:12px;height:12px;margin:-6px 0 0 -6px}
+.jy-ans{border:2px solid #fff;background:transparent}
+.jy-msg{font-size:14.5px;margin:10px 0 2px}.jy-res{font-size:13.5px;color:var(--accent);min-height:1.4em;margin:0}
+.jy-ctl{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;margin-top:6px}
+.jy-ctl .btn{border:0}
+.dl-dev{margin:0}.dl-dev .dl-svg{max-width:420px;margin:0 auto}
+.dl-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:14px;margin-top:18px}
+@media(max-width:800px){.dl-grid{grid-template-columns:1fr}}
+.dl-vas{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#add39c,#f2c25c,#e5683f);margin:6px 0 4px}
+.dl-vas i{position:absolute;top:-6px;width:6px;height:26px;margin-left:-3px;background:#1f2a33;border-radius:3px;left:50%}
+.dl-vasl{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.dl-tracebox{position:relative;height:170px;margin-top:12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.dl-trace{position:absolute;inset:0;width:100%;height:100%}
+/* homepage */
+.homehero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.homehero h1{font-size:clamp(32px,4.2vw,48px)}
+.hcollage{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hcollage img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 14px 30px -22px rgba(31,42,51,.5)}
+.hcollage img:first-child{grid-column:1/-1;aspect-ratio:16/8}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:18px}
+.pcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);transition:box-shadow .2s,transform .2s}
+.pcard:hover{box-shadow:0 14px 30px -18px rgba(31,42,51,.45);transform:translateY(-2px)}
+.pcard:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.pimg{display:block;aspect-ratio:4/3;background:#f6f6f6}.pimg img,.pimg svg{width:100%;height:100%;object-fit:cover;display:block}
+.pbody{padding:12px 14px 16px;display:flex;flex-direction:column;gap:4px}
+.pbody b{font-size:16.5px}.pbody span{font-size:14.5px;color:var(--soft)}
+.pbody em{font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--accent);align-self:flex-start;border-radius:4px;padding:1px 8px}
+.svc{display:grid;gap:12px}
+.svc div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.svc span{font-size:14.5px;color:var(--soft)}
+.vd .spec td,.vd .spec th{white-space:normal}
