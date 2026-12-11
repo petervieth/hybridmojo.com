@@ -1,383 +1,81 @@
 <!DOCTYPE html>
-<!-- This site was created in Webflow. http://www.webflow.com--><!-- Last Published: Thu Nov 21 2013 17:44:25 GMT+0000 (UTC) -->
-<html data-wf-site="52798aeaa91514e151000001" data-submit-form="/submitQuote.php">
-  <head>
-    <meta charset="utf-8">
-    <title>Hybridmojo, LLC - Custom Product Development</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="css/normalize.css">
-    <link rel="stylesheet" type="text/css" href="css/webflow.css">
-    <link rel="stylesheet" type="text/css" href="css/hybridmojo.webflow.css">
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    <script type="text/javascript" src="js/webflow.js"></script>
-    <script type="text/javascript" src="http://www.google.com/recaptcha/api/js/recaptcha_ajax.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.4.7/webfont.js"></script>
-    <script>
-      WebFont.load({
-        google: {
-          families: ["Montserrat:400,700","Bitter:400,700","Oswald:300,400,700"]
-        }
-      });
-    </script>
-    <link rel="icon" type="image/gif" href="favicon.gif">
-    <link rel="apple-touch-icon" href="favicon.gif">
-    <script>
-    /*$("#email-form").submit(
-      $.ajax({
-                  cache: false,
-                  type: 'POST',
-                  data: ("#email-form").serialize(),
-                  url : 'submitQuote.php'
-                  success: function (html) {
-                      $(".w-form-done").show().delay(5000).fadeOut();
-                  },
-                  error: function(data, textStatus, jqXHR) {
-                      $(".w-form-done").show().delay(5000).fadeOut();
-                  }
-              })
-    );*/
-    
-    $( document ).ready(function() {
-      Recaptcha.create("6Lf8HusSAAAAAIhVdf_eEwNYvTZJd3UJ5MEEt3qH",
-        "form-captcha",
-        {
-          theme: "blue"
-          }
-          
-      );
-    });
-    </script>
-  </head><body>
-  <header class="section">
-    <div class="w-container">
-      <div class="w-row">
-        <div class="w-col w-col-5 w-clearfix subfooter-left">
-          <img class="logo-in-header" src="images/atomic-logo-with-name2.png" alt="atomic-logo-with-name2.png" width="400px" height="74px">
-          <div class="app-name">Custom Product Development</div>
-        </div>
-        <div class="w-col w-col-7 nav-column"><a class="nav-link" href="index.html#page-nav-products" target="_self">PORTFOLIO</a><a class="nav-link" href="index.html#page-nav-display" target="_self">SERVICES</a><a class="nav-link" href="index.html#page-nav-share" target="_self">share</a><a class="app-store-button nav-link"
-          href="index.html#page-nav-contact">Contact Us</a>
-        </div>
-      </div>
-    </div>
-  </header>
-  <div class="section hero">
-    <div class="w-container">
-      <div class="w-row">
-        <div class="w-col w-col-6">
-          <img class="hero-iphone" src="images/joystick-v2-straight-on_330.png" height="445px" width="330px" alt="joystick-v2-straight-on.png">
-        </div>
-        <div class="w-col w-col-6 call-to-action">
-          <h1 class="hero-header">Enabling cutting edge neurology research.</h1>
-          <p class="hero-subtitle">Stand-alone fMRI safe input devices.</p><a class="button" href="index.html#page-nav-contact">Contact Us</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!--div class="w-clearfix section white" id="page-nav-organize">
-    <div class="w-container">
-      <div class="w-row organize-row">
-        <div class="w-col w-col-4">
-          <h2>Dream.</h2>
-          <div class="w-container polaroid">
-            <img class="photo" src="images/joystick-sketch.png" alt="joystick-sketch.png" width="200px" height="150px">
-            <div class="polaroid-title">Text Here</div>
-          </div>
-        </div>
-        <div class="w-col w-col-4">
-          <h2>Design.</h2>
-          <div class="w-container polaroid">
-            <img class="photo" src="images/joystick-wireframe.png" alt="joystick-wireframe.png" width="200px" height="150px">
-            <div class="polaroid-title">Text Here</div>
-          </div>
-        </div>
-        <div class="w-col w-col-4">
-          <h2>Build.</h2>
-          <div class="w-container polaroid">
-            <img class="photo" src="images/joystick.jpg" alt="joystick.jpg" width="200px" height="150px">
-            <div class="polaroid-title">Text Here</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="section greybackground grey" id="page-nav-display">
-    <div class="w-container">
-      <div class="w-row">
-        <div class="w-col w-col-6 center">
-          <img src="images/process-diagram-blue.png" alt="Process Diagram" width="327px" height="461px">
-        </div>
-        <div class="w-col w-col-6">
-          <h2>Services for a variety of needs.</h2>
-          <p>We have experience in documenting, developing, and validating both software and hardware in regulated industries. Whether you need to validate enterprise software, source a drop in lateral flow imaging module for your diagnostic product, or
-            commission a custom MRI fixture for your research lab, we have experience with them all.</p>
-          <div class="w-row">
-            <div class="w-col w-col-4 w-col-small-4 w-col-tiny-4">
-              <div class="icon-title">Software</div>
-              <img src="images/binary.png" width="57px" alt="binary.png">
-            </div>
-            <div class="w-col w-col-4 w-col-small-4 w-col-tiny-4">
-              <div class="icon-title">Hardware</div>
-              <img src="images/gear.png" width="57px" alt="gear.png">
-            </div>
-            <div class="w-col w-col-4 w-col-small-4 w-col-tiny-4">
-              <div class="icon-title">Validation</div>
-              <img src="images/check.png" width="57px" alt="check.png">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div-->
-  <div class="section grey greybackground" id="page-nav-medical-devices">
-    <div class="w-container">
-      <div class="w-row">
-        <div class="w-col">
-          <h2>Products for a variety of applications.</h2>
-          <p>We&apos;ve created a portfolio of products that can be purchased off the shelf or customized for your application.<br/><br/></p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="section" id="page-nav-products">
-    <div class="w-container">
-      <h3>MRI</h3>
-      <p>Input devices designed for use with fMRI machines.</p>
-      <div class="w-row product-row">
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/joystick.html" target="_blank">
-            <div class="w-container polaroid">
-              <img class="photo" src="products/mri/images/joystick-1-200x150.jpg" alt="joystick" width="200px" height="150px">
-              <div class="polaroid-title">Joystick</div>
-            </div>
-          </a>
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/tablet.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="products/mri/images/touchpad-1-200x150.jpg" width="200px" height="150px" alt="Touchpad">
-            <div class="polaroid-title">Touchpad/Tablet</div>
-          </div>
-          </a>          
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/qwerty-keyboard.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="products/mri/images/qwerty1-460w.png"  width="200px" height="150px" alt="QWERTY Keyoard">
-            <div class="polaroid-title">QWERTY Keyboard</div>
-          </div>
-          </a>
-        </div>
-        <!--div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/numeric-keypad.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="products/mri/images/numeric-460w.png"  width="200px" height="150px" alt="Numeric Keyoard">
-            <div class="polaroid-title">Numeric Keypad</div>
-          </div>
-          </a>
-        </div-->
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/midi-keyboard.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="images/products-midi_keyboard_thumb_200x150.jpg"  width="200px" height="150px" alt="MIDI Keyoard">
-            <div class="polaroid-title">MIDI Keyboard</div>
-          </div>
-          </a>
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/piezostimulator.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="images/products-piezo-stimulator-thumb-200x150.png"  width="200px" height="150px" alt="Piezo Stimulator">
-            <div class="polaroid-title">Piezo Stimulator</div>
-          </div>
-          </a>
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/eyetracker.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="images/products-headcoil_eyetracker2_200x150.png"  width="200px" height="150px" alt="Eyetracker">
-            <div class="polaroid-title">Eyetracker</div>
-          </div>
-          </a>
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/shaker.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="images/products-shaker1-150.png"  width="200px" height="150px" alt="Pneumatic Shaker">
-            <div class="polaroid-title">Pneumatic Shaker</div>
-          </div>
-          </a>
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/pointer5.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="products/mri/images/pointer-1-200x150.jpg"  width="200px" height="150px" alt="Pointer w/ Buttons">
-            <div class="polaroid-title">5 Button Pointing Device</div>
-          </div>
-          </a>
-        </div>
-        <div class="w-col w-col-3">
-          <a class="w-inline-block" href="products/mri/pointer1.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="products/mri/images/pointer-2-200x150.jpg"  width="200px" height="150px" alt="Pointer Only">
-            <div class="polaroid-title">1 Button Pointing Device</div>
-          </div>
-          </a>
-        </div>
-        
- 
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hybridmojo | MRI/MEG-Safe Devices for Neuroscience Research</title>
+<meta name="claude:search" content="Product page for a Hybridmojo MRI and MEG compatible research input device, with photos, a system layout diagram, key features, specifications and how to request a quote. Clean white engineering spec-sheet look with orange accents.">
+<meta name="description" content="MRI- and MEG-compatible keyboards, touchpads, joysticks, rating dials and stimulators for neuroscience research. Standard USB devices: no drivers, no data acquisition box.">
+<meta name="keywords" content="MRI compatible keyboard, fMRI joystick, MRI touchpad, MRI MIDI keyboard, MEG input device, fMRI response devices, neuroscience research equipment">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Hybridmojo | MRI/MEG-Safe Devices for Neuroscience Research">
+<meta property="og:description" content="MRI- and MEG-compatible keyboards, touchpads, joysticks, rating dials and stimulators for neuroscience research. Standard USB devices: no drivers, no data acquisition box.">
+<link rel="icon" type="image/gif" href="favicon.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@400&display=swap">
+<link rel="stylesheet" href="products/mri/mri-v2.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/hybridmojo-logo-outline.svg" alt="Hybridmojo" width="400" height="74"><span>MRI/MEG-Safe Devices for Neuroscience Research</span></a>
+  <nav class="nav" aria-label="Main"><a href="index.html#products">PRODUCTS</a><a href="index.html#services">SERVICES</a><a href="index.html#contact">CONTACT</a></nav>
+</div></header>
 
 
-      </div>
-      <!--h3>Medical Devices</h3>
-      <p>Fully working diagnostic devices demonstrating licensable technologies.</p>
-      <div class="w-row product-row">
-        <div class="w-col w-col-3">
-        <a class="w-inline-block" href="products/medical/qreader.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="images/q-reader.jpg" alt="q-reader.jpg" width="200px" height="150px">
-            <div class="polaroid-title">Q-Reader</div>
-          </div>
-        </a>
-        </div>
-        <div class="w-col w-col-3">
-        <a class="w-inline-block" href="products/medical/agmeter.html" target="_blank">
-          <div class="w-container polaroid">
-            <img class="photo" src="images/agmeter-200x150.jpg" alt="agmeter-200x150.jpg" width="200px" height="150px">
-            <div class="polaroid-title">Agmeter</div>
-          </div>
-        </a>
-        </div>
-      </div>
-    </div>
-    <div class="section grey greybackground" id="page-nav-medical-devices">
-      <div class="w-container">
-        <div class="w-row">
-          <div class="w-col w-col-3 center"></div>
-          <div class="w-col w-col-9">
-            <h2>Read about our work.</h2>
-          </div>
-        </div>
-        <div class="w-row case-study-row">
-          <div class="w-col w-col-3 casestudyimagecell">
-            <img class="photo" src="images/square-tile.scale-100.png" alt="StockSoup" width="200px" height="150px">
-          </div>
-          <div class="w-col w-col-9">
-            <p>StockSoup, LLC wanted to get a first mover advantage by building and releasing an investing application into the Microsoft Store before the competition. We coached StockSoup through development of requirements documentation and staffing of
-              outsourced developers. We then built the trickiest parts of a Windows Store application that uses the power of d3.js charting, clever financial data API mashups, and user analytics to bring a uniquely visual approach to stock watch lists
-              to Windows 8 desktops and tablets.</p>
-          </div>
-        </div>
-        <div class="w-row case-study-row">
-          <div class="w-col w-col-9 casestudyimagecell">
-            <p>A South San Francisco based pharmaceutical company was behind on launching a Clinical Trial Management System to manage their domestic and international trials. Documentation was incomplete, data had not been migrated from legacy spreadsheets,
-              and system configuration was incomplete. We rapidly developed full lifecycle documentation and test protocols for the system, tools to process and clean legacy data, worked with business users to finalize the system configuration, and got
-              sign off from Quality Assurance that the system was in compliance with applicable regulations. The system went live on time.</p>
-          </div>
-          <div class="w-col w-col-3">
-            <img class="photo" src="images/rx.png" alt="Pharma" width="200px" height="150px">
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="section purple">
-      <div class="w-container">
-        <h2 class="price-text">How do we get started?</h2>
-      </div>
-    </div>
-    <div class="w-container" id="page-nav-contact">
-      <div class="w-row organize-row">
-        <div class="w-col w-col-9">
-          <h2>Contact us.</h2>
-          <p>Let us know if you have questions about any of our products or are looking to commission a custom design.</p>
-          <img src="email.png" style="width:300px"/>
-        </div>
-        <div class="w-col w-col-3 center"></div>
-      </div-->
-      <!--<div class="w-form">
-        <form class="submit-form" name="email-form" id="email-form" data-name="Email Form" data-submit-form="/submitQuote.php" action="/submitQuote.php" method="POST">
-         <div class="w-row">
-            <div class="w-col w-col-6">
-              <label for="name">Name:</label>
-              <input class="w-input" type="text" placeholder="Enter your name" name="name" data-name="Name" required="required"></input>
-              <label for="name">Organization:</label>
-              <input class="w-input" type="text" placeholder="Enter your organization name" name="organization" data-name="Organization" required="required"></input>
-              <label for="name">Phone (optional):</label>
-              <input class="w-input" type="text" placeholder="Enter your phone number" name="phone" data-name="Phone"></input>
-              <label for="email">Email Address:</label>
-              <input class="w-input" type="text" placeholder="Enter your email address" name="email" data-name="Email" required="required"></input>
-            </div>
-            <div class="w-col w-col-6 onehundredpercentcolumn">
-              <label for="name">Message:</label>
-              <textarea class="w-input onehundredpercenttextarea" placeholder="Enter the details of your inquiry" name="message"></textarea>
-            </div>
-          </div>
-          <div class="w-row">
-            <div class="w-col w-col-6">
-              <label for="name">Postal Code or City (required if requesting a quote):</label>
-              <input class="w-input" type="text" placeholder="Enter your postal code or city name" name="postalCode" data-name="postalCode"></input>
-            </div>
-            <div class="w-col w-col-6">
-              <label for="name">Country (required if requesting a quote):</label>
-              <input class="w-input" type="text" placeholder="Enter your country here" name="countryCode" data-name="CountryCode"></input>
-            </div>
-          </div>
-          <div class="w-row">
-            <div class="w-col w-col-6" id="form-captcha">
-              &nbsp;
-            </div>
-          </div>
-          <input class="w-button button" type="submit" value="Submit" data-wait="Please wait..."></input>
-        </form>
-        <div class="w-form-done">
-          <p>Thank you! Your submission has been received!</p>
-        </div>
-        <div class="w-form-fail">
-          <p>Oops! Something went wrong while submitting the form :(<p class="submitError"></p></p>
-        </div>
-      </div>-->
-    </div>
+<main>
+<span id="page-nav-organize"></span>
+<section class="wrap hero homehero">
+  <div>
+    <h1>MRI- and MEG-safe input devices for neuroscience research</h1>
+    <p class="lede">Keyboards, touchpads, joysticks and more that work inside the scanner and plug into your stimulus PC by USB. No drivers, no data acquisition box, nothing to install.</p>
+    <div class="cta"><a class="btn" href="#products">See the products</a><a class="btn ghost" href="#contact">Ask a question</a></div>
   </div>
-  <!--div class="section purple">
-    <div class="w-container">
-      <h2 class="price-text">Want to know more?</h2>
-    </div>
+  <div class="hcollage">
+    <img src="products/mri/images/v3/qwerty-hero-sm.jpg" alt="MRI QWERTY keyboard" width="640" height="480">
+    <img src="products/mri/images/v3/midi-hero-sm.jpg" alt="MRI MIDI keyboard" width="640" height="480">
+    <img src="images/home/touchpad.jpg" alt="MRI touchpad" width="640" height="480">
   </div>
-  <div class="section subfooter white">
-    <div class="w-container">
-      <div class="w-row">
-        <div class="w-col w-col-6 left-column">
-          <h3>See some of our experimental work.</h3>
-        </div>
-        <div class="w-col w-col-6 subfooter-right">
-          <h3>Keep up to date with us.</h3>
-          <a class="w-inline-block social-button" href="mailto:support@webflow.com?subject=Hello!" target="_blank">
-            <img src="images/0ebbdb2f-7fb6-4c01-9b1f-b90f5b675dbf_7a-social-email.png" width="21px" alt="0ebbdb2f-7fb6-4c01-9b1f-b90f5b675dbf_7a-social-email.png">
-          </a>
-          <a class="w-inline-block social-button" href="http://facebook.com/webflowapp" target="_blank">
-            <img src="images/6178b192-94cd-448f-9c5c-c55385ff9286_7b-social-facebook.png" width="21px" alt="6178b192-94cd-448f-9c5c-c55385ff9286_7b-social-facebook.png">
-          </a>
-          <a class="w-inline-block social-button" href="http://twitter.com/webflowapp" target="_blank">
-            <img src="images/21750886-ef6f-461c-86de-ddae6dd582aa_7c-social-twitter.png" width="21px" alt="21750886-ef6f-461c-86de-ddae6dd582aa_7c-social-twitter.png">
-          </a><a class="blog-link" href="http://www.webflow.com">Visit our blog</a>
-        </div>
-      </div>
-    </div>
-  </div-->
-  <div class="section grey footer">
-    <div class="w-container">
-          <p class="footer-text">
-      (C) <span id="year"></span> Hybridmojo, LLC
-    </p>
-    
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
+</section>
 
-      <img class="logo-in-footer" src="images/atomic-logo-with-name2.png" width="200" alt="atomic-logo-with-name2.png">
-    </div>
+<section class="band pale" id="why"><div class="wrap">
+  <h2>Why labs choose Hybridmojo</h2>
+  <div class="keys"><div class="key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg><b>No drivers, no interface box</b><p>Each device shows up as a standard USB keyboard, mouse, game controller or MIDI device, so it works with E-Prime, PsychoPy, Psychtoolbox and the rest.</p></div><div class="key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3v9a6 6 0 0 0 12 0V3"/><path d="M6 7h3M15 7h3"/><path d="M3 20l18-16" stroke-width="2.4"/></svg><b>Built for the magnet room</b><p>Non-ferrous construction, non-ferrous patch-panel connectors where a device needs them, and firmware filtering against scanner noise.</p></div><div class="key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M6 6l12 12"/></svg><b>Proven in published research</b><p>A long track record in fMRI labs at 3T, independent testing at 7T, use in MEG, and a list of publications on each product page.</p></div><div class="key"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12c2-6 4-6 6 0s4 6 6 0 4-6 6 0"/></svg><b>Try before you buy</b><p>Interactive virtual devices on the product pages, plus browser-based test and setup tools for your own unit.</p></div></div>
+</div></section>
+
+<section class="band" id="products"><div class="wrap">
+  <h2>MRI and MEG products</h2>
+  <p>Off-the-shelf devices, each available with modifications for your study. Products marked &ldquo;Try it&rdquo; have an interactive demo on their page.</p>
+  <div class="pgrid"><a class="pcard" href="products/mri/qwerty-keyboard.html"><span class="pimg"><img src="products/mri/images/v3/qwerty-hero-sm.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>QWERTY keyboard</b><span>Full-size 103-key USB keyboard for MRI and MEG.</span></span></a><a class="pcard" href="products/mri/midi-keyboard.html"><span class="pimg"><img src="products/mri/images/v3/midi-hero-sm.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>MIDI keyboard</b><em>Try it</em><span>33 or 37 full-size keys for music and brain research.</span></span></a><a class="pcard" href="products/mri/tablet.html"><span class="pimg"><img src="images/home/touchpad.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>Touchpad and drawing tablet</b><em>Try it</em><span>6.5&Prime; to 19&Prime; pads for pointing, drawing and handwriting.</span></span></a><a class="pcard" href="products/mri/joystick.html"><span class="pimg"><img src="images/home/joystick.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>Joystick</b><em>Try it</em><span>Two axes and five buttons: pointer and response pad in one.</span></span></a><a class="pcard" href="products/mri/dial.html"><span class="pimg"><svg viewBox="0 0 320 240" role="img" aria-label="Rating dial illustration"><rect width="320" height="240" fill="#f6f6f6"/><rect x="60" y="40" width="200" height="165" rx="22" fill="#2b3238"/><circle cx="160" cy="122" r="62" fill="none" stroke="#3d464d" stroke-width="8"/><path d="M116 166 A62 62 0 1 1 210 90" fill="none" stroke="#add39c" stroke-width="8" stroke-linecap="round"/><circle cx="160" cy="122" r="44" fill="#eef0f1"/><rect x="157" y="82" width="6" height="22" rx="3" fill="#e5683f" transform="rotate(40 160 122)"/><circle cx="82" cy="62" r="11" fill="#e5683f"/><circle cx="238" cy="62" r="11" fill="#4f7a3c"/></svg></span><span class="pbody"><b>Rating dial</b><em>New &middot; Try it</em><span>One knob and two buttons for continuous ratings.</span></span></a><a class="pcard" href="products/mri/pointer5.html"><span class="pimg"><img src="images/home/pointer5.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>5-button pointing device</b><span>Hand-held thumb stick with a button for each finger.</span></span></a><a class="pcard" href="products/mri/pointer1.html"><span class="pimg"><img src="images/home/pointer1.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>1-button pointing device</b><span>Hand-held thumb stick that clicks.</span></span></a><a class="pcard" href="products/mri/piezostimulator.html"><span class="pimg"><img src="images/home/piezo.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>Piezo stimulator</b><span>Up to 10 finger stimulators, 2 Hz to 2 kHz, scriptable.</span></span></a><a class="pcard" href="products/mri/eyetracker.html"><span class="pimg"><img src="images/home/eyetracker.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>Eye-tracker camera</b><span>Head-coil-mounted IR camera for eye tracking.</span></span></a><a class="pcard" href="products/mri/shaker.html"><span class="pimg"><img src="images/home/shaker.jpg" alt="" width="640" height="480" loading="lazy"></span><span class="pbody"><b>Pneumatic shaker</b><span>60&ndash;120 Hz touch stimulus, triggered by a 5 V signal.</span></span></a></div>
+</div></section>
+
+<span id="page-nav-display"></span>
+<section class="band pale" id="services"><div class="wrap split">
+  <div>
+    <h2>Custom devices and engineering services</h2>
+    <p>Need something that isn&rsquo;t on the list? We design and build custom fixtures and input devices for research labs, and modify our existing products for specific paradigms.</p>
+    <p>We also document, develop and validate software and hardware in regulated industries, from enterprise software validation to diagnostic device components.</p>
   </div>
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-<script type="text/javascript" src="js/webflow.js"></script>
+  <div class="svc">
+    <div><b>Hardware</b><span>Custom MRI-safe devices, enclosures, cabling and firmware</span></div>
+    <div><b>Software</b><span>Browser-based tools, device firmware and data pipelines</span></div>
+    <div><b>Validation</b><span>Full-lifecycle documentation and test protocols for regulated environments</span></div>
+  </div>
+</div></section>
+
+<span id="page-nav-contact"></span>
+<section class="band" id="contact"><div class="wrap quote">
+  <div><h2>Get in touch</h2>
+  <p>Questions about a product, a quote, or a custom design? Email us. For a quote, include the product and quantity, your full shipping address with a phone number for the carrier, and your scanner make and field strength.</p>
+  <p class="note">Most orders are grant-funded; we can provide a formal quote for your purchasing department before a PO is issued.</p></div>
+  <div class="mail"><img src="email.png" alt="Email address" width="684" height="85"></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>&copy; <span id="year">2026</span> Hybridmojo, LLC &middot; For research use only</span><img src="images/hybridmojo-logo-outline.svg" alt="Hybridmojo" width="400" height="74"></div></footer>
+<dialog class="lb" id="lb"><button class="x" type="button" aria-label="Close">&times;</button><img alt=""><p></p></dialog>
+<script>{
+document.getElementById('year').textContent=new Date().getFullYear();
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+document.querySelectorAll('.gal button,.shot button').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;li.alt=b.dataset.cap;lp.textContent=b.dataset.cap;lb.showModal();}));
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('x'))lb.close();});
+}</script>
 </body>
 </html>
