@@ -4,7 +4,7 @@
    PICTURE: big graded product photo + a magnet-room / control-room diagram
    COLOUR and TYPE: brand orange #e5683f, deep slate #1f2a33, pastel green #add39c (tints #e6f1de, text #4f7a3c); Montserrat
    LAYOUT: modest title strip, hero photo, key-feature row, diagram, specs, gallery, quote */
-:root{--ink:#1f2a33;--soft:#55636e;--line:#d9e0e5;--bg:#fff;--pale:#f6f6f6;--room:#e6f1de;--accent:#e5683f;--blue:#4f7a3c;--green:#add39c;color-scheme:light}
+:root{--ink:#1f2a33;--soft:#55636e;--line:#d9e0e5;--bg:#fff;--pale:#f0f6eb;--room:#e6f1de;--accent:#e5683f;--blue:#4f7a3c;--green:#add39c;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -259,3 +259,18 @@ kbd{font-family:Menlo,Consolas,monospace;font-size:13px;border:1px solid var(--l
 .svc div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
 .svc span{font-size:14.5px;color:var(--soft)}
 .vd .spec td,.vd .spec th{white-space:normal}
+
+/* brand green accents */
+.top{border-bottom:3px solid var(--green)}
+.hero .tag{background:var(--green);color:var(--ink)}
+.key svg{color:#4f7a3c}
+.key{border-top:3px solid var(--green)}
+.foot{border-top:4px solid var(--green)}
+.homehero{position:relative}
+.homehero::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:linear-gradient(135deg,#dcebd1 0%,#eef6e8 55%,#fff 100%);z-index:-1}
+.pbody em{background:var(--green);color:var(--ink)}
+.pcard{border-bottom:3px solid var(--green)}
+.callout{background:#eef6e8}
+.crumbs .alt a,a{color:#3f6a2f}
+.btn.ghost{border-color:var(--green)}
+.spec th{color:#4f7a3c}
