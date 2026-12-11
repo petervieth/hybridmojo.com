@@ -4,7 +4,7 @@
    PICTURE: big graded product photo + a magnet-room / control-room diagram
    COLOUR and TYPE: brand orange #e5683f, deep slate #1f2a33, pastel green #add39c (tints #e6f1de, text #4f7a3c); Montserrat
    LAYOUT: modest title strip, hero photo, key-feature row, diagram, specs, gallery, quote */
-:root{--ink:#1f2a33;--soft:#55636e;--line:#d9e0e5;--bg:#fff;--pale:#f0f6eb;--room:#e6f1de;--accent:#e5683f;--blue:#4f7a3c;--green:#add39c;color-scheme:light}
+:root{--ink:#1f2a33;--soft:#55636e;--line:#d9e0e5;--bg:#fff;--pale:#f4f9f0;--room:#e6f1de;--accent:#e5683f;--blue:#4f7a3c;--green:#add39c;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
@@ -274,3 +274,13 @@ kbd{font-family:Menlo,Consolas,monospace;font-size:13px;border:1px solid var(--l
 .crumbs .alt a,a{color:#3f6a2f}
 .btn.ghost{border-color:var(--green)}
 .spec th{color:#4f7a3c}
+
+/* chosen scheme A: solid green top bar and footer, white page */
+.top{background:#add39c;border-bottom:0}
+.brand img{height:38px;width:auto}
+.brand span{color:#1f2a33;border-left-color:#1f2a33}
+.nav a{color:#1f2a33}.nav a:hover{color:#fff}
+.homehero::before{display:none}
+.foot{background:#add39c;color:#1f2a33;border-top:0}
+.foot img{filter:none;opacity:1;height:30px}
+.foot a{color:#1f2a33}
