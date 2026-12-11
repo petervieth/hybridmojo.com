@@ -3,10 +3,10 @@
 {
 const root = document.getElementById('vd-tp');
 if (root) {
-  const SIZES = {                     // active area, inches (Touchpad brochure, Jan 2023; 15" not in brochure: estimate)
+  const SIZES = {                     // active area, inches (Touchpad brochure, Jan 2023; 15" from Peter, Dec 2026)
     s6: { w: 6.0, h: 3.6, label: '6.5″' },
     s10: { w: 8.3, h: 6.3, label: '10″' },
-    s15: { w: 12.0, h: 9.0, label: '15″', est: true },
+    s15: { w: 11.69, h: 8.88, label: '15″' },
     s19: { w: 14.75, h: 11.8, label: '19″' },
   };
   const MON_W_CM = 53.1;              // 24-inch 16:9 monitor width
