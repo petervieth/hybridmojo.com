@@ -50,7 +50,7 @@ if (root) {
     ctx.clearRect(0, 0, w, h);
     ctx.strokeStyle = '#e3e7ea'; ctx.lineWidth = 1;
     for (const g of [0, 512, 1023]) { ctx.beginPath(); ctx.moveTo(0, Y(g)); ctx.lineTo(w, Y(g)); ctx.stroke(); }
-    for (const m of marks) { ctx.strokeStyle = m.i ? '#4f7a3c' : '#e5683f'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X(m.t), 0); ctx.lineTo(X(m.t), h); ctx.stroke(); }
+    for (const m of marks) { ctx.strokeStyle = m.i ? '#3fa0e0' : '#d63b2f'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(X(m.t), 0); ctx.lineTo(X(m.t), h); ctx.stroke(); }
     ctx.strokeStyle = '#1f2a33'; ctx.lineWidth = 2.5; ctx.beginPath();
     pts.forEach((p, i) => i ? ctx.lineTo(X(p.t), Y(p.v)) : ctx.moveTo(X(p.t), Y(p.v))); ctx.stroke();
     $('.dl-vas i').style.left = val() / 1023 * 100 + '%';
